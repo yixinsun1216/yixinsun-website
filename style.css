@@ -179,7 +179,7 @@ a:hover { color: var(--outline-hover); }
   color: var(--ink);
 }
 .section-subtitle {
-  font-size: 1.25rem;
+  font-size: 1.4rem;
   margin: 3rem 0 2rem;
 }
 
@@ -337,4 +337,12 @@ a:hover { color: var(--outline-hover); }
     gap: 1.5rem;
     margin-bottom: 3rem;
   }
+}
+
+/* ---------- Nav icon (LinkedIn) ---------- */
+.nav-links li { display: flex; align-items: center; }
+.nav-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  display: block;
 }
